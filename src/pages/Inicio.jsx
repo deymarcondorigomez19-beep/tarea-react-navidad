@@ -26,7 +26,7 @@ function Inicio() {
             etiqueta="Celebración"
             titulo="Compartir en Familia"
             descripcion="Momentos especiales para agradecer, abrazar y celebrar juntos."
-            imagen="https://teknon.quironsalud.com/idcsalud-client/cm/images?locale=es_ES&idMmedia=691570"
+            imagen="https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=800&q=80"
           />
         </div>
       </div>
