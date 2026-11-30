@@ -1,0 +1,23 @@
+.grilla-inicio {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas: "tarjeta1 tarjeta2";
+}
+
+.tarjeta-a {
+  grid-area: tarjeta1;
+}
+
+.tarjeta-b {
+  grid-area: tarjeta2;
+}
+
+@media (max-width: 768px) {
+  .grilla-inicio {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "tarjeta1"
+      "tarjeta2";
+  }
+}

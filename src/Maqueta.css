@@ -1,0 +1,32 @@
+.padre {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: auto auto 1fr auto;
+  grid-template-areas:
+    "titulo titulo"
+    "menu menu"
+    "contenido redes"
+    "pie pie";
+}
+
+.titulo { grid-area: titulo; }
+.menu { grid-area: menu; }
+.contenido { grid-area: contenido; }
+.redes { grid-area: redes; }
+.pie { grid-area: pie; }
+
+@media (max-width: 768px) {
+  .padre {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "titulo"
+      "menu"
+      "contenido"
+      "redes"
+      "pie";
+  }
+}
